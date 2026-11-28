@@ -2,7 +2,7 @@
 
 **A Framework and Benchmark for LLM-RL Generalization in Agricultural Management**
 
-[Website](https://agrimanager-framework.github.io/) · [Paper](TODO(paper-url)) · [Models & Data](https://huggingface.co/AgriManager-Framework) · [Training logs](https://wandb.ai/agrimanager) · [Docs](docs/README.md)
+[Website](https://agrimanager-framework.github.io/) · [Paper](https://arxiv.org/abs/2611.28844) · [Models & Data](https://huggingface.co/AgriManager-Framework) · [Training logs](https://wandb.ai/agrimanager) · [Docs](docs/README.md)
 
 ![AgriManager overview](assets/main_diagram.png)
 
@@ -32,7 +32,7 @@ familiar **distribution shift** in weather, crops and prices.
 
 This repository accompanies the NeurIPS 2026 Evaluations and Datasets track
 paper *AgriManager: A Framework and Benchmark for LLM-RL Generalization in
-Agricultural Management* (`TODO(paper-url)`: proceedings and arXiv links).
+Agricultural Management* ([arXiv:2611.28844](https://arxiv.org/abs/2611.28844)).
 
 ## Models, training curves and test sets
 
@@ -132,7 +132,7 @@ If you use AgriManager, please cite the paper. A machine-readable entry is in
 [CITATION.cff](CITATION.cff).
 
 ```bibtex
-@inproceedings{agrimanager2026,
+@inproceedings{gui2026agrimanager,
   title     = {AgriManager: A Framework and Benchmark for {LLM-RL} Generalization
                in Agricultural Management},
   author    = {Gui, Chi and Zheng, Junwen and Nigam, Ritwik and Yang, Qianlan and
@@ -141,6 +141,8 @@ If you use AgriManager, please cite the paper. A machine-readable entry is in
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS),
                Evaluations and Datasets Track},
   year      = {2026},
+  eprint    = {2611.28844},
+  archivePrefix = {arXiv},
 }
 ```
 

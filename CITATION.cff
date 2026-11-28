@@ -1,4 +1,3 @@
-# TODO(doi): add the proceedings or arXiv identifier.
 cff-version: 1.2.0
 message: "If you use AgriManager, please cite the paper below."
 title: "AgriManager"
@@ -55,3 +54,9 @@ preferred-citation:
       given-names: "Vikram S."
   collection-title: "Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track"
   year: 2026
+  doi: "10.48550/arXiv.2611.28844"
+  url: "https://arxiv.org/abs/2611.28844"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.28844"
+      description: "arXiv preprint"
